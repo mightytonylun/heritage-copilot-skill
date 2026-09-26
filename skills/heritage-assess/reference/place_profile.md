@@ -33,6 +33,9 @@ requirement for a formal document.
   that are not in the documents. This is Hard Rule 4 of the skill.
 - **Cite the source** of every item — which document, and where possible which
   section or page.
+- **Keep the document's element codes.** Where a report labels elements (e.g.
+  "HFA-14", "W-08", "Room 12"), carry that code exactly as written. Stable codes let
+  later check-ups, registers and spreadsheets match the same element over time.
 - **Flag confidence.** Mark each item high / medium / low confidence. A clear
   heading-level statement is high; an aside buried in prose is lower.
 - **Record contradictions.** Documents from different authors or years often
@@ -58,12 +61,12 @@ document touches it — and say so.
 Plain-language summary of why the place matters, drawn from the documents.
 
 ### Significant fabric
-| Element | Significance level (as stated) | Conservation notes | Source |
-|---------|-------------------------------|--------------------|--------|
+| Code | Element | Significance level (as stated) | Conservation notes | Source |
+|------|---------|-------------------------------|--------------------|--------|
 
 ### Known vulnerabilities
-| Issue / at-risk element | Stated urgency | Source | Confidence |
-|-------------------------|----------------|--------|------------|
+| Code | Issue / at-risk element | Stated urgency | Source | Confidence |
+|------|-------------------------|----------------|--------|------------|
 
 ### Conservation policies and constraints
 - What must not be altered / requires consent / is otherwise restricted — with source.
@@ -74,6 +77,10 @@ Plain-language summary of why the place matters, drawn from the documents.
 
 ### Outstanding actions
 Recommended works named in the documents but not recorded as completed — with source.
+
+### Walk-round prompts
+| # | What to check (plain words) | Codes | Risk | Why (source) |
+|---|-----------------------------|-------|------|--------------|
 
 ### Source documents
 | Title | Date | Type | Extraction confidence |
@@ -97,8 +104,28 @@ knowing how to act. Cover, in plain language:
 3. **What must not be touched without advice** — the binding constraints.
 4. **What is still outstanding** — works recommended but not yet done.
 5. **What to check** — the review flags, so the reader knows what is uncertain.
+6. **What to look at on each walk-round** — the walk-round prompts, in brief.
 
 Avoid jargon. Where a document uses a technical term, gloss it once.
+
+---
+
+## Walk-round prompts
+
+The profile ends with a short list of **walk-round prompts**: the things a volunteer
+should look at on every routine check, so the professional's knowledge travels with
+them. In STEWRD's care cycle (Notice → Record → Read → Tend) these prompts are the
+**Notice** step; a professional sets them up once from the documents, and items kept
+under watch are added after each check-up.
+
+- Draw prompts **only** from the documents: known vulnerabilities, outstanding
+  actions, and anything the documents say to monitor. Never invent a risk.
+- Write each as one thing a person can see or check on a walk, in plain words:
+  "After heavy rain, check the corner below Window 8" — not "inspect drainage".
+- Tie each prompt to its element codes and a risk tag where one applies: **Water**,
+  **Safety**, **Pest**, **Collection**.
+- Mark anything that must not be touched: "look, don't touch" (e.g. suspected asbestos).
+- Keep the list short, usually 5–12 prompts, worst risks first.
 
 ---
 

@@ -55,7 +55,8 @@ notes, or the user's own typed notes. Accept PDF, Word, plain text, or pasted te
 
 Read each document and extract into the structured Place Profile: significance
 summary; significant fabric; known vulnerabilities; conservation policies and
-constraints; maintenance history; outstanding actions; source documents. Trace every
+constraints; maintenance history; outstanding actions; source documents. Keep each
+element's code exactly as the document writes it. Trace every
 item to its source. Flag low-confidence and ambiguous extractions.
 
 **A document's significance grading is the document's own.** If a CMP grades its
@@ -75,6 +76,14 @@ be touched without advice, what works are still outstanding, and what to check.
 A place may be a single building or a precinct of many buildings — structure the
 profile accordingly (group fabric and vulnerabilities by building where relevant).
 
+## Step 4 — Draft the walk-round prompts
+
+From the vulnerabilities, outstanding actions and anything the documents say to
+monitor, draft 5–12 **walk-round prompts**: plain-words checks a volunteer can make
+on every routine visit, each tied to its element codes, a risk tag, and its source.
+See `reference/place_profile.md`. In STEWRD these become the prompts for the Notice
+step of each check-up.
+
 ---
 
 # OUTPUT
@@ -88,9 +97,10 @@ for the file. Then save the full result as Markdown next to the user's documents
 
 1. Place Brief — the plain-English summary
 2. Place Profile — the structured extraction
-3. Source documents and confidence notes
-4. Review flags — low-confidence items, ambiguities, contradictions, document age
-5. Limitations note (see Hard Rule 5)
+3. Walk-round prompts — ready to use on the next check-up
+4. Source documents and confidence notes
+5. Review flags — low-confidence items, ambiguities, contradictions, document age
+6. Limitations note (see Hard Rule 5)
 
 To go further — assess significance, condition, or conservation works — the user can
 run `heritage-significance`, `heritage-condition`, `heritage-recommend`, or the full

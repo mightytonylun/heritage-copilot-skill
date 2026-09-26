@@ -8,7 +8,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-blueviolet)
 ![Framework](https://img.shields.io/badge/framework-Burra_Charter_2013-8a6f4a)
-![Version](https://img.shields.io/badge/version-0.2-orange.svg)
+![Version](https://img.shields.io/badge/version-0.3-orange.svg)
 ![Status](https://img.shields.io/badge/status-early_release-lightgrey)
 
 ---
@@ -158,12 +158,21 @@ and runs on its own.
 
 ---
 
-## Background
+## Background: how it fits STEWRD
 
 This skill grew out of **STEWRD Heritage Copilot**, a research project on management
-tools for small and low-budget heritage sites. `/heritage-brief` is a distilled, open
-adaptation of STEWRD's *Heritage Document Analyser* concept — making the knowledge in
-a place's existing documents reach the people who care for it day to day.
+tools for small and low-budget heritage sites
+([mightytonylun.github.io/stewrd-heritage-copilot](https://mightytonylun.github.io/stewrd-heritage-copilot/)).
+STEWRD runs heritage care as a regular check-up around one loop:
+**Notice → Record → Read → Tend**.
+
+- `/heritage-brief` is the open version of STEWRD's **Agent 0, the Heritage Document
+  Analyser**: the one-off setup a professional runs from the documents a place
+  already has. Its Place Profile keeps the documents' own element codes, and its
+  **walk-round prompts** become the Notice step of each check-up.
+- `/heritage-condition` uses the same four condition headlines as STEWRD **Agent 1,
+  the Condition Assessor**: Stable (Good), Monitor (Fair), Engage a tradesperson
+  (Poor), Refer to a specialist (Critical).
 
 It has been tested end to end on a real 184-page Conservation Management Plan (the
 Queen Victoria Market CMP, 2003).
@@ -208,3 +217,11 @@ by, affiliated with, or produced by Australia ICOMOS.
 
 MIT — see [LICENSE](LICENSE). The referenced charters and guidelines remain the
 copyright of Australia ICOMOS; this licence covers the skill's own text only.
+
+## Changelog
+
+- **0.3** (Sept 2026): `/heritage-brief` adds walk-round prompts and keeps each
+  document's element codes; condition headlines aligned with STEWRD Agent 1
+  (Stable / Monitor / Engage a tradesperson / Refer to a specialist).
+- **0.2**: restructured into a five-command suite, agent-agnostic framing.
+- **0.1**: initial release.

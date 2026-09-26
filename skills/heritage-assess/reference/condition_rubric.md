@@ -4,13 +4,17 @@ Supports the `heritage-condition` command, and Phase 3 of `heritage-assess`. Def
 assessing heritage building fabric. Condition is assessed per element and is a
 separate axis from significance.
 
+Each level has a short **headline**: the response wording a volunteer acts on. Lead
+with the headline, then the grade: "Engage a tradesperson · Poor". The same four
+headlines are used in STEWRD Agent 1 (Condition Assessor).
+
 When uncertain between two levels, choose the more severe one.
 
 ---
 
 ## GOOD
 
-**Headline:** Stable — revisit at the next annual check.
+**Headline:** Stable. Look again at the next check-up.
 
 **Definition:** No visible defects, or only very minor surface marks or dust.
 No active deterioration. No immediate action needed.
@@ -25,7 +29,7 @@ No active deterioration. No immediate action needed.
 
 ## FAIR
 
-**Headline:** Routine upkeep — repaint, clean or seal as needed.
+**Headline:** Monitor. Routine upkeep (repaint, clean or seal) as needed.
 
 **Definition:** Minor to moderate defects present but deterioration appears stable
 or slow. Routine maintenance by an owner or standard tradesperson (painter, glazier,
@@ -47,7 +51,7 @@ Review within 12 months.
 
 ## POOR
 
-**Headline:** Consult a heritage professional.
+**Headline:** Engage a tradesperson with heritage experience.
 
 **Definition:** Significant defects affecting the building fabric that go beyond
 repainting, cleaning or minor sealing. A tradesperson with heritage experience is
@@ -68,7 +72,7 @@ needed within 3–6 months. Do not attempt DIY repairs on these items.
 
 ## CRITICAL
 
-**Headline:** Seek urgent specialist heritage advice.
+**Headline:** Refer to a specialist heritage professional, urgently.
 
 **Definition:** Severe defects threatening structural integrity, occupant safety,
 or irreversible loss of heritage fabric. Seek specialist heritage professional

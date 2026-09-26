@@ -62,7 +62,8 @@ If the user has documents (CMPs, HIAs, statements of significance, asset/mainten
 plans, condition reports, register entries, archival notes — PDF, Word, or text),
 read them and extract a structured **Place Profile**: significance summary,
 significant fabric, known vulnerabilities, conservation policies and constraints,
-maintenance history, outstanding actions, source documents.
+maintenance history, outstanding actions, source documents, and a short list of
+walk-round prompts. Keep element codes exactly as the documents write them.
 
 See `reference/place_profile.md`. Cite every item to its source. Record
 contradictions. Flag low-confidence extractions. **Note each document's age** — old

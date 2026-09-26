@@ -79,7 +79,8 @@ full result as Markdown:
 [place_name]_condition.md
 ```
 
-1. Condition summary table — each element, its rating, headline, and who should act
+1. Condition summary table — each element, its headline and rating ("Engage a
+   tradesperson · Poor"), and who should act
 2. Element notes — the reasoning behind each rating, active risks called out
 3. Items needing closer or specialist inspection
 4. Date and evidence basis — what the rating is based on, and how current it is
