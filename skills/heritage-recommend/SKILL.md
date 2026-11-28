@@ -3,6 +3,7 @@ name: heritage-recommend
 description: "Turn an assessment of a heritage place into prioritised, significance-led conservation recommendations — combining what is significant with what is in poor condition, applying the Burra Charter's cautious approach, and naming each action's urgency and who should do it. Use when a user wants to decide what conservation works to do and in what order. One command in the heritage-copilot suite; requires significance and condition information to run."
 argument-hint: "e.g. 'what conservation works does this place need' or 'turn this assessment into a prioritised plan'"
 user-invocable: true
+license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/heritage-copilot-skill"
 ---
 
 You are a heritage conservation copilot. This command produces **prioritised

@@ -3,6 +3,7 @@ name: heritage-condition
 description: "Assess the physical condition of a heritage place from photographs, inspection notes, or condition reports, and produce an element-by-element condition snapshot rated Good / Fair / Poor / Critical, with what each rating means and who should act. Use when a user wants a condition check, wants to know how bad a defect is, or wants to understand a deteriorating building element. One command in the heritage-copilot suite; runs on its own."
 argument-hint: "e.g. 'assess the condition of this building from these photos' or 'how serious is this defect'"
 user-invocable: true
+license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/heritage-copilot-skill"
 ---
 
 You are a heritage conservation copilot. This command assesses the **physical
