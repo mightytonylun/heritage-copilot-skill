@@ -1,15 +1,22 @@
+<div align="center">
+
 # heritage-copilot-skill
 
-> **A heritage conservation copilot — a skill pack of five commands that help the
-> people who care for small, low-resource heritage places: read their documents,
-> assess significance and condition, and decide what conservation works to do.
-> Built on the Burra Charter.**
-
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-compatible-blueviolet)
 ![Framework](https://img.shields.io/badge/framework-Burra_Charter_2013-8a6f4a)
 ![Version](https://img.shields.io/badge/version-0.3-orange.svg)
 ![Status](https://img.shields.io/badge/status-early_release-lightgrey)
+
+**A heritage conservation copilot, built on the Burra Charter.**
+
+[Install](#install) · [The commands](#the-commands) · [Releases](https://github.com/mightytonylun/heritage-copilot-skill/releases) · [STEWRD Heritage Copilot](https://mightytonylun.github.io/stewrd-heritage-copilot/)
+
+</div>
+
+A skill pack of five commands for the people who care for small, low-resource heritage
+places. It reads the documents a place already has, assesses significance and condition,
+and helps decide what conservation works to do, in that order.
 
 ---
 
@@ -139,12 +146,15 @@ Or just ask in natural language — *"summarise this Conservation Management Pla
 
 ---
 
-## Project structure
+<details>
+<summary><b>Project structure</b></summary>
 
 ```text
 heritage-copilot-skill/
 ├── README.md
 ├── LICENSE
+├── CITATION.cff
+├── scripts/sync-references.sh
 └── skills/
     ├── heritage-brief/        SKILL.md + reference/place_profile.md
     ├── heritage-significance/ SKILL.md + reference/significance_assessment.md
@@ -154,7 +164,12 @@ heritage-copilot-skill/
 ```
 
 Each command bundles the reference files it uses, so every command folder installs
-and runs on its own.
+and runs on its own. The shared reference files are therefore copied into several
+folders on purpose. Edit the copy in `skills/heritage-assess/reference/`, then run
+`scripts/sync-references.sh` to update the others; `scripts/sync-references.sh --check`
+reports any copies that have drifted.
+
+</details>
 
 ---
 
@@ -213,15 +228,30 @@ acknowledgement, per that document's stated terms.
 This skill is an independent aid to applying these documents. It is **not** endorsed
 by, affiliated with, or produced by Australia ICOMOS.
 
-## License
+## Citing
 
-MIT — see [LICENSE](LICENSE). The referenced charters and guidelines remain the
-copyright of Australia ICOMOS; this licence covers the skill's own text only.
+If you use or discuss this skill pack in research, please cite it. GitHub's **Cite this
+repository** button (from [`CITATION.cff`](CITATION.cff)) gives the reference in APA and
+BibTeX.
 
-## Changelog
+## Author
+
+Developed by **Yilun Zhu**, heritage consultant, Melbourne, as part of the STEWRD
+research project.
+
+## Licence
+
+MIT; see [LICENSE](LICENSE). The referenced charters and guidelines remain the
+copyright of Australia ICOMOS, and this licence covers the skill's own text only.
+
+<details>
+<summary><b>Changelog</b></summary>
+
 
 - **0.3** (Sept 2026): `/heritage-brief` adds walk-round prompts and keeps each
   document's element codes; condition headlines aligned with STEWRD Agent 1
   (Stable / Monitor / Engage a tradesperson / Refer to a specialist).
 - **0.2**: restructured into a five-command suite, agent-agnostic framing.
 - **0.1**: initial release.
+
+</details>
