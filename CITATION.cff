@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or discuss this skill pack in research, please cite it as below."
+title: "heritage-copilot-skill: a Burra Charter heritage conservation skill pack"
+type: software
+authors:
+  - family-names: Zhu
+    given-names: Yilun
+repository-code: "https://github.com/mightytonylun/heritage-copilot-skill"
+url: "https://mightytonylun.github.io/stewrd-heritage-copilot/"
+license: MIT
+version: "0.3"
+date-released: 2026-09-26
+keywords:
+  - heritage
+  - conservation
+  - Burra Charter
+  - statement of significance
+  - condition assessment
+  - Claude skill
