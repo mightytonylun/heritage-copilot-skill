@@ -246,8 +246,8 @@ BibTeX.
 
 ## Author
 
-Developed by **Yilun Zhu**, heritage consultant, Melbourne, as part of the STEWRD
-research project.
+Developed by **Yilun Zhu**, heritage consultant, Melbourne, as part of STEWRD, an
+independent research project.
 
 ## Licence
 
@@ -255,8 +255,8 @@ The pack is licensed under
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE.md)
 (CC BY-NC-SA 4.0). You may use, share and adapt it for non-commercial purposes,
 provided you credit the author and release adaptations under the same licence.
-Commercial use, such as a consultancy using it in paid work or building it into a
-product, needs a separate licence: [contact the author](https://github.com/mightytonylun).
+Commercial use, such as paid consulting work or building it into a product, is not
+covered. For any use outside these terms, [contact the author](https://github.com/mightytonylun).
 
 - **Earlier versions.** Versions up to and including v0.3 were released under the MIT
   License, and those copies remain under MIT.
@@ -271,7 +271,7 @@ product, needs a separate licence: [contact the author](https://github.com/might
 
 <br/>
 
-- **0.3.1** (Nov 2026): relicensed under CC BY-NC-SA 4.0; licence named in each
+- **Since 0.3** (Nov 2026): relicensed under CC BY-NC-SA 4.0; licence named in each
   `SKILL.md`; Use with care section; README restyled to match STEWRD.
 - **0.3** (Sept 2026): `/heritage-brief` adds walk-round prompts and keeps each
   document's element codes; condition headlines aligned with STEWRD Agent 1

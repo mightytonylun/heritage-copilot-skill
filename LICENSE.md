@@ -11,7 +11,7 @@ Versions released before 28 November 2026 (up to and including v0.3) were publis
 
 This licence covers the pack's own text only. The Burra Charter and the Conservation Guidelines for Building Surveyors (Phillips and Truman, 2002) remain the copyright of Australia ICOMOS Incorporated.
 
-For commercial licensing, contact Yilun Zhu via https://github.com/mightytonylun.
+For any use not covered by this licence, contact Yilun Zhu via https://github.com/mightytonylun.
 
 ---
 
