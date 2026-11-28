@@ -1,12 +1,3 @@
-<p align="center">
-  <a href="https://mightytonylun.github.io/stewrd/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/stewrd-mark-light.svg">
-      <img alt="STEWRD mark: an arched doorway" src="docs/brand/stewrd-mark-dark.svg" width="72" height="72">
-    </picture>
-  </a>
-</p>
-
 <h1 align="center">STEWRD Skills</h1>
 
 <p align="center">
@@ -205,7 +196,6 @@ accepted under the same licence.
 ```text
 stewrd-skills/
 ├── README.md, CHANGELOG.md, LICENSE.md, NOTICE, ATTRIBUTION.md, CITATION.cff
-├── docs/brand/                the STEWRD mark
 ├── scripts/sync-references.sh
 └── skills/
     ├── heritage-brief/        SKILL.md + reference/place_profile.md
@@ -267,6 +257,5 @@ If you use or discuss STEWRD Skills in research, please cite it: GitHub's **Cite
 repository** button (from [`CITATION.cff`](CITATION.cff)) gives the reference in APA and BibTeX.
 
 <p align="center">
-  <a href="https://mightytonylun.github.io/stewrd/"><img alt="STEWRD" src="docs/brand/stewrd-mark-dark.svg" width="28"></a><br>
   <sub>Part of STEWRD, an independent research project by <a href="https://github.com/mightytonylun">Yilun Zhu</a>, heritage consultant, Melbourne. Not a product of the author's employer.</sub>
 </p>
