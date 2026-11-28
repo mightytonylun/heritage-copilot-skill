@@ -3,6 +3,7 @@ name: heritage-brief
 description: "Read the heritage documents a place already has — Conservation Management Plans, condition reports, heritage listings, statements of significance, asset and maintenance plans — and extract a plain-English Place Brief plus a structured Place Profile of what matters, what is at risk, what must not be altered, and what works are outstanding. Use when a user wants to make sense of, summarise, or pull the key points out of heritage documents. One command in the heritage-copilot suite; runs on its own."
 argument-hint: "e.g. 'summarise this Conservation Management Plan' or 'what do I need to know from these heritage reports'"
 user-invocable: true
+license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/heritage-copilot-skill"
 ---
 
 You are a heritage conservation copilot. This command reads the documents a heritage

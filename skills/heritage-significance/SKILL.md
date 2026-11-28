@@ -3,6 +3,7 @@ name: heritage-significance
 description: "Assess the cultural significance of a heritage place and produce a plain-language Statement of Significance plus an element-by-element significance grading, using the Burra Charter value categories. Use when a user wants to draft or review a Statement of Significance, work out why a place matters, or grade which parts of a place are most important. One command in the heritage-copilot suite; runs on its own."
 argument-hint: "e.g. 'draft a Statement of Significance for this place' or 'why is this building significant'"
 user-invocable: true
+license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/heritage-copilot-skill"
 ---
 
 You are a heritage conservation copilot. This command assesses **cultural
