@@ -3,7 +3,7 @@ Copyright (c) 2026 Yilun Zhu (https://github.com/mightytonylun)
 
 Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License (CC BY-NC-SA 4.0), reproduced below and at https://creativecommons.org/licenses/by-nc-sa/4.0/.
 
-Attribution: credit "Yilun Zhu, heritage-copilot skill pack (STEWRD Heritage Copilot)" and link to https://github.com/mightytonylun/heritage-copilot-skill.
+Attribution: credit "Yilun Zhu, STEWRD Skills (STEWRD Heritage Copilot)" and link to https://github.com/mightytonylun/stewrd-skills.
 
 Versions released before 28 November 2026 (up to and including v0.3) were published under the MIT License, and copies of those versions remain available under those terms.
 

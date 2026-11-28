@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use or discuss this skill pack in research, please cite it as below."
-title: "heritage-copilot-skill: a Burra Charter heritage conservation skill pack"
+title: "STEWRD Skills: Burra Charter heritage conservation skills for Claude Code"
 type: software
 authors:
   - family-names: Zhu
     given-names: Yilun
-repository-code: "https://github.com/mightytonylun/heritage-copilot-skill"
-url: "https://mightytonylun.github.io/stewrd-heritage-copilot/"
+repository-code: "https://github.com/mightytonylun/stewrd-skills"
+url: "https://mightytonylun.github.io/stewrd/"
 license: CC-BY-NC-SA-4.0
 keywords:
   - heritage

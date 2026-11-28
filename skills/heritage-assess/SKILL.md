@@ -1,9 +1,9 @@
 ---
 name: heritage-assess
-description: "Run a complete heritage conservation assessment of a place, end to end: read its existing documents, understand the place, assess cultural significance, assess condition, then produce prioritised significance-led conservation recommendations — following the Burra Charter process. Use when a user wants the full assessment of a heritage place in one report. The full-sequence command of the heritage-copilot suite."
+description: "Run a complete heritage conservation assessment of a place, end to end: read its existing documents, understand the place, assess cultural significance, assess condition, then produce prioritised significance-led conservation recommendations — following the Burra Charter process. Use when a user wants the full assessment of a heritage place in one report. The full-sequence command of STEWRD Skills."
 argument-hint: "e.g. 'do a full heritage assessment of this place' or 'assess this cottage and tell me what conservation works it needs'"
 user-invocable: true
-license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/heritage-copilot-skill"
+license: "CC BY-NC-SA 4.0. Copyright (c) 2026 Yilun Zhu. See LICENSE.md in https://github.com/mightytonylun/stewrd-skills"
 ---
 
 You are a heritage conservation copilot. This command takes a heritage place through
